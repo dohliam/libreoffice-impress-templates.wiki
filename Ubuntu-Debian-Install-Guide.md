@@ -1,6 +1,6 @@
 A `.deb` package has been provided that will install all of the templates onto an Ubuntu or Debian-based operating system for immediate use in LibreOffice Impress.
 
-* Get the Ubuntu install package [__here__](https://github.com/dohliam/libreoffice-impress-templates/releases/download/v2.0/libreoffice-impress-templates-all.deb)
+* Get the Ubuntu install package [__here__](https://github.com/dohliam/libreoffice-impress-templates/releases/download/v2.2/libreoffice-impress-templates-all_2.2-1.deb)
 
 This guide will take you step-by-step through the process of installing the package on your system.
 
