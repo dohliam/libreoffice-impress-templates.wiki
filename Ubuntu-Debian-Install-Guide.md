@@ -15,4 +15,5 @@ This guide will take you step-by-step through the process of installing the pack
     3. Click on the "Install Package" button and follow the prompts to install the package (this may ask you to enter your password)
 3. Open LibreOffice Impress
 4. Open the Template Manager: _File > Templates > Manage_ or `Ctrl+Shift+N`
-5. Click on the _Presentations_ tab at the top of the Template Manager window. You should see 200+ new templates listed.
+5. Click on the _settings > Refresh_ button at the bottom left of Template Manager window.
+6. Click on the _Presentations_ tab at the top of the Template Manager window. You should see 200+ new templates listed.
